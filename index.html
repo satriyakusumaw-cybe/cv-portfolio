@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Satriya Kusuma Wardani — CV &amp; Portofolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="wrap hero">
+    <div class="hero-grid">
+      <button
+        class="theme-icon-btn"
+        type="button"
+        id="theme-toggle-btn"
+        aria-label="Ganti mode tampilan"
+        aria-pressed="true"
+        title="Ganti Mode Malam / Siang"
+      >
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+      </button>
+
+      <div class="profile-box">
+        <img
+          src="assets/profile.jpg"
+          alt="Foto profil Satriya Kusuma Wardani"
+          class="avatar"
+          data-fallback="SW"
+        />
+        <span class="status-dot">Siap Site / Proyek</span>
+      </div>
+
+      <div>
+        <p class="badge">D4 Teknik Otomasi • PPNS</p>
+        <h1>Satriya Kusuma Wardani</h1>
+        <p class="subtitle">Automation, Electrical &amp; Project Engineer</p>
+        <p class="desc">
+          Lulusan D4 Teknik Otomasi dengan pengalaman praktik di bidang kelistrikan industri, perakitan
+          dan instalasi panel, generator set, serta pemeliharaan peralatan listrik dan mekanik.
+          Memiliki pengalaman dalam wiring, distribusi daya, instrumentation, monitoring, dan
+          troubleshooting, serta memahami pemrograman PLC dan HMI.
+        </p>
+
+        <div class="cta">
+          <a
+            class="btn primary"
+            href="assets/Curriculum%20Vitae%20SATRIYA%20KUSUMA%20WARDANI.pdf"
+            target="_blank"
+            rel="noopener"
+          >
+            Lihat CV (PDF)
+          </a>
+          <a
+            class="btn"
+            href="assets/Curriculum%20Vitae%20SATRIYA%20KUSUMA%20WARDANI.pdf"
+            download
+          >
+            Download PDF
+          </a>
+          <a class="btn" href="#hubungi-saya">Hubungi Saya</a>
+          <button class="btn ghost" type="button" id="copy-email-btn">Copy Email</button>
+        </div>
+        <p class="feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>Profil &amp; Biodata</h2>
+      <div class="grid">
+        <div class="item">
+          <h3>Tempat, Tanggal Lahir</h3>
+          <p class="muted">Ponorogo, 30 Agustus 2002</p>
+        </div>
+        <div class="item">
+          <h3>Domisili</h3>
+          <p class="muted">Jawa Timur</p>
+        </div>
+        <div class="item">
+          <h3>Kontak</h3>
+          <p class="muted">0812 3825 1817 • satriyakusumaw38@gmail.com</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Pengalaman</h2>
+      <div class="list">
+        <article class="row exp-row">
+          <img
+            src="assets/logo-indodaya.png"
+            alt="Logo PT Indodaya Power Engineering"
+            class="exp-logo"
+            data-fallback="IPE"
+          />
+          <div class="exp-body">
+            <div>
+              <h3>PT Indodaya Power Engineering</h3>
+              <p class="muted">On the Job Training • 10 Oktober – 25 Desember 2025</p>
+            </div>
+            <ul class="bullets">
+              <li>Membantu perakitan, wiring, fabrikasi, dan instalasi panel capacitor bank, panel distribusi, serta panel ATS-AMF.</li>
+              <li>Pemasangan komponen panel, perakitan busbar, dan pekerjaan wiring berdasarkan gambar teknik.</li>
+              <li>Membuat dan membaca electrical diagram, wiring diagram, serta layout panel menggunakan AutoCAD.</li>
+              <li>Mendukung perakitan dan instalasi genset, cable termination, serta proses commissioning.</li>
+              <li>Pemeliharaan dan troubleshooting genset, panel distribusi, capacitor bank, dan goods lift.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="row exp-row">
+          <img
+            src="assets/logo-pertamina.png"
+            alt="Logo PT Pertamina EP"
+            class="exp-logo"
+            data-fallback="PEP"
+          />
+          <div class="exp-body">
+            <div>
+              <h3>PT Pertamina EP – Regional 2, Zona 5</h3>
+              <p class="muted">Internship – Production &amp; Projects • 12 Agustus – 1 Oktober 2025</p>
+            </div>
+            <ul class="bullets">
+              <li>Mempelajari operasi produksi serta sistem SCADA, PLC, RTU, instrumentasi, dan komunikasi data.</li>
+              <li>Mengamati sistem kontrol, proteksi, dan monitoring listrik pada Turbine Generator (termasuk pemantauan getaran).</li>
+              <li>Mengembangkan prototipe monitoring getaran menggunakan sensor ADXL345 dan ESP32 serta dashboard PHP/MySQL.</li>
+              <li>Pengujian dan analisis akselerasi, velocity RMS, velocity peak, serta troubleshooting noise sensor dan Wi-Fi.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Pendidikan</h2>
+      <div class="list">
+        <article class="row edu-row">
+          <img
+            src="assets/logo-ppns.png"
+            alt="Logo Politeknik Perkapalan Negeri Surabaya"
+            class="edu-logo"
+            data-fallback="PPNS"
+          />
+          <div>
+            <h3>Politeknik Perkapalan Negeri Surabaya (PPNS)</h3>
+            <p class="muted">D4 Teknik Otomasi • 2022–2026 • GPA 3.32 / 4.00</p>
+          </div>
+        </article>
+        <article class="row edu-row">
+          <img
+            src="assets/logo-smk.png"
+            alt="Logo SMK Negeri 1 Jenangan"
+            class="edu-logo"
+            data-fallback="SMK"
+          />
+          <div>
+            <h3>SMK Negeri 1 Jenangan – Ponorogo</h3>
+            <p class="muted">Otomasi Industri • 2018–2021 • Rata-rata 85.07 / 100</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Tugas Akhir</h2>
+      <div class="list">
+        <article class="row">
+          <div>
+            <h3>Implementasi Metode Decision Tree pada Prototype Sistem Pengisian dan Pengepakan Beras Berbasis PLC dan HMI</h3>
+            <p class="muted">Tugas Akhir • 2025–2026</p>
+          </div>
+          <ul class="bullets">
+            <li>Merancang sistem pengisian dan pengepakan beras otomatis menggunakan PLC, HMI, load cell, transmitter, motor, dan conveyor.</li>
+            <li>Menerapkan metode Decision Tree melalui logika IF–ELSE pada PLC berdasarkan target berat serta melakukan pengujian dan evaluasi akurasi sistem.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>Proyek</h2>
+        <div class="filters" role="group" aria-label="Filter proyek">
+          <button class="chip active" type="button" data-filter="all">Semua</button>
+          <button class="chip" type="button" data-filter="iot">Instrumentasi &amp; IoT</button>
+          <button class="chip" type="button" data-filter="vision">Machine Vision</button>
+        </div>
+      </div>
+
+      <div class="grid" id="project-grid">
+        <article class="item" data-category="iot">
+          <h3>Comparative Performance Testing of ADXL345-Based Vibration Meter</h3>
+          <p class="muted">Proyek Instrumentasi &amp; Condition Monitoring • Internship Pertamina PHE ONWJ</p>
+          <ul class="item-list">
+            <li>Membuat prototipe vibration meter berbasis ADXL345 dan ESP32 untuk mengukur akselerasi, velocity RMS, dan velocity peak pada generator 100 kVA.</li>
+            <li>Membandingkan hasil pengukuran dengan vibration meter VB8; deviasi komparatif 0,14% pada velocity dan 1,40% pada acceleration.</li>
+          </ul>
+        </article>
+
+        <article class="item" data-category="vision">
+          <h3>Machine Vision-Based Volleyball Player Action Detection System</h3>
+          <p class="muted">Proyek Machine Vision</p>
+          <ul class="item-list">
+            <li>Mengembangkan sistem deteksi aksi pemain bola voli menggunakan YOLOv5s dan webcam (Service, Smash, Tosser, dan Blocking).</li>
+            <li>Mengintegrasikan hasil deteksi dengan ESP32 melalui komunikasi serial dan menampilkan informasi pada LCD I2C.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Kemampuan</h2>
+      <div class="grid">
+        <div class="item">
+          <h3>Teknis</h3>
+          <ul class="item-list">
+            <li>Sistem Kontrol</li>
+            <li>PLC Programming (Omron, Siemens)</li>
+            <li>Programming C++</li>
+            <li>HMI Design</li>
+            <li>SCADA</li>
+            <li>Electrical Wiring &amp; Desain</li>
+            <li>Preventive &amp; Corrective Maintenance</li>
+            <li>Kalibrasi Sensor &amp; Aktuator</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h3>Software</h3>
+          <ul class="item-list">
+            <li>AutoCAD</li>
+            <li>GX Works2</li>
+            <li>CX-Programmer</li>
+            <li>TIA Portal V18</li>
+            <li>CX-Designer</li>
+            <li>WinCC SCADA</li>
+            <li>EasyBuilder Pro</li>
+            <li>Arduino IDE</li>
+            <li>Proteus</li>
+            <li>EAGLE</li>
+            <li>FluidSIM</li>
+            <li>Python</li>
+            <li>MySQL</li>
+            <li>Microsoft Office</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h3>Soft Skill</h3>
+          <ul class="item-list">
+            <li>Kepemimpinan</li>
+            <li>Problem Solving</li>
+            <li>Komunikasi</li>
+            <li>Manajemen Tim</li>
+            <li>Public Speaking</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Organisasi, Pelatihan &amp; Bahasa</h2>
+      <div class="grid">
+        <div class="item">
+          <h3>Organisasi</h3>
+          <ul class="item-list">
+            <li>Dewan Kerja Daerah Jawa Timur — Sekretaris I (2023–Sekarang)</li>
+            <li>Lembaga Minat Bakat PPNS — Wakil Ketua Dept. Kominfo</li>
+            <li>Himpunan Mahasiswa Teknik Otomasi — Staff Ahli Minat &amp; Bakat</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h3>Pelatihan &amp; Sertifikasi</h3>
+          <ul class="item-list">
+            <li>PLC &amp; Mikrokontroler (2023)</li>
+            <li>LKMM-Pra TD PPNS (2022)</li>
+            <li>Kursus Pengelolaan Dewan Kerja Jatim — Peserta Terbaik (2022)</li>
+            <li>Pelatihan Pemuda Kader Provinsi Jawa Timur (2023)</li>
+            <li>Latihan Pengembangan Kepemimpinan Pramuka Nasional (2024)</li>
+            <li>Pelatihan Lanjutan Brigade Penolong Jatim – MFR (2024)</li>
+            <li>Pendidikan &amp; Pelatihan Selam Scuba Diving – ADS Internasional (2024)</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h3>Bahasa</h3>
+          <ul class="item-list">
+            <li>Bahasa Indonesia (aktif)</li>
+            <li>Bahasa Inggris (pasif)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="hubungi-saya">
+      <h2>Hubungi Saya</h2>
+      <p class="muted">
+        Silakan kirim pesan langsung melalui Gmail atau WhatsApp untuk keperluan rekrutmen, interview, maupun proyek.
+      </p>
+
+      <form class="msg-form" id="message-form">
+        <div class="form-grid">
+          <label>
+            <span>Nama / Perusahaan</span>
+            <input type="text" id="sender-name" placeholder="Contoh: PT ... / HRD" required />
+          </label>
+          <label>
+            <span>Posisi / Keperluan</span>
+            <input type="text" id="sender-role" placeholder="Contoh: Project Engineer / Interview" />
+          </label>
+        </div>
+
+        <label>
+          <span>Pesan</span>
+          <textarea
+            id="sender-message"
+            rows="4"
+            placeholder="Tulis pesan, jadwal interview, atau informasi lowongan..."
+            required
+          ></textarea>
+        </label>
+
+        <div class="cta">
+          <button class="btn primary" type="button" id="send-gmail-btn">Kirim via Gmail</button>
+          <button class="btn btn-wa" type="button" id="send-wa-btn">Kirim via WhatsApp</button>
+          <button class="btn" type="button" id="copy-email-contact-btn">Salin Email</button>
+          <button class="btn" type="button" id="copy-wa-contact-btn">Salin No. WA</button>
+        </div>
+        <p class="feedback" id="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-meta">
+        <span>Email: <strong>satriyakusumaw38@gmail.com</strong></span>
+        <span>WA/Telp: <strong>0812 3825 1817</strong></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <small>© <span id="year"></span> Satriya Kusuma Wardani</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
